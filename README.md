@@ -1,4 +1,10 @@
-# Welcome to your Expo app 👋
+# Client-Ai App Using Expo
+
+# Screenshoot App
+<img width="717" height="1600" alt="WhatsApp Image 2026-12-27 at 23 16 26 (1)" src="https://github.com/user-attachments/assets/752cfd91-792c-4c7b-ab9d-de0939fad7ae" />
+<img width="717" height="1600" alt="WhatsApp Image 2026-12-27 at 23 16 26 (2)" src="https://github.com/user-attachments/assets/5c82fa8e-b26f-4b00-8ac2-ac60baf5f544" />
+<img width="717" height="1600" alt="WhatsApp Image 2026-12-27 at 23 16 26" src="https://github.com/user-attachments/assets/4a700382-49f6-41b8-b8c4-7484d7d46ac3" />
+
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
